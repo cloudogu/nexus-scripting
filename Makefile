@@ -1,7 +1,7 @@
 MAKEFILES_VERSION=11.3.0
 GOTAG=1.27.4
 ARTIFACT_ID=nexus-scripting
-VERSION=0.3.2
+VERSION=0.3.3
 
 .DEFAULT_GOAL:=compile-generic
 
