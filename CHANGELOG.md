@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.3.3] - 2026-12-09
+### Changed
+- [#8] Bump Go to v1.27.4
+
 ## [v0.3.2] - 2026-02-17
 ### Fixed
 - Fixes botched release number from previous release

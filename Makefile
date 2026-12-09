@@ -1,7 +1,7 @@
-MAKEFILES_VERSION=10.6.0
-GOTAG=1.26.0
+MAKEFILES_VERSION=11.3.0
+GOTAG=1.27.4
 ARTIFACT_ID=nexus-scripting
-VERSION=0.3.2
+VERSION=0.3.3
 
 .DEFAULT_GOAL:=compile-generic
 
@@ -14,3 +14,4 @@ include build/make/test-common.mk
 include build/make/test-unit.mk
 include build/make/package-tar.mk
 include build/make/clean.mk
+include build/make/dependencies-gomod.mk
