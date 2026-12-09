@@ -14,3 +14,4 @@ include build/make/test-common.mk
 include build/make/test-unit.mk
 include build/make/package-tar.mk
 include build/make/clean.mk
+include build/make/dependencies-gomod.mk
